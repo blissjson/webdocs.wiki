@@ -1,4 +1,4 @@
-# Docsify搭建教程
+# 说明
 * 本项目是基于 [docsify](https://docsify.js.org/#/zh-cn/) 搭建。
 
 ## 搭建步骤
