@@ -1,5 +1,6 @@
 # 说明
 * 本项目是基于 [docsify](https://docsify.js.org/#/zh-cn/) 搭建。
+* jsdelivr的CDN在大陆出现问题，导致页面无法显示，可尝试更换[bootcdn](https://www.bootcdn.com/docsify/)
 
 ## 搭建步骤
 ### 准备工作
